@@ -39,7 +39,7 @@ I'm a Computer Engineering student at Universidad de Córdoba. I like picking up
 <img src="https://img.shields.io/badge/ROCm-ED1C24?style=flat-square&logo=amd&logoColor=white">
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/davd-snchz/DroneSwarm"><img src="assets/droneswarm.svg" alt="DroneSwarm" width="100%"></a>
+<a href="https://github.com/davd-snchz/DroneSwarm"><img src="assets/droneswarm.png" alt="DroneSwarm" width="100%"></a>
 <b><a href="https://github.com/davd-snchz/DroneSwarm">DroneSwarm</a></b>: a leaderless ROS 2 drone swarm that shapes itself into your hand. It survives lost drones and absorbs late joiners.
 <br/><br/>
 <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white">
