@@ -30,7 +30,6 @@ I'm a Computer Engineering student at Universidad de Córdoba. I like picking up
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/davd-snchz/aigis"><img src="assets/aigis.svg" alt="Aigis" width="100%"></a>
 <b><a href="https://github.com/davd-snchz/aigis">Aigis</a></b>: a real-time voice assistant that runs 100% locally. It knows when you've finished talking, thinks and answers with a cloned voice.
 <br/><br/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
@@ -39,7 +38,6 @@ I'm a Computer Engineering student at Universidad de Córdoba. I like picking up
 <img src="https://img.shields.io/badge/ROCm-ED1C24?style=flat-square&logo=amd&logoColor=white">
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/davd-snchz/DroneSwarm"><img src="assets/droneswarm.png" alt="DroneSwarm" width="100%"></a>
 <b><a href="https://github.com/davd-snchz/DroneSwarm">DroneSwarm</a></b>: a leaderless ROS 2 drone swarm that shapes itself into your hand. It survives lost drones and absorbs late joiners.
 <br/><br/>
 <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white">
@@ -50,7 +48,6 @@ I'm a Computer Engineering student at Universidad de Córdoba. I like picking up
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/davd-snchz/mystash"><img src="assets/mystash.svg" alt="mystash" width="100%"></a>
 <b><a href="https://github.com/davd-snchz/mystash">mystash</a></b>: a social-app backend built with DDD and hexagonal architecture.
 <br/><br/>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
@@ -58,7 +55,6 @@ I'm a Computer Engineering student at Universidad de Córdoba. I like picking up
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/davd-snchz/QuickTasks"><img src="assets/quicktasks.svg" alt="QuickTasks" width="100%"></a>
 <b><a href="https://github.com/davd-snchz/QuickTasks">QuickTasks</a></b>: a Linux desktop task and calendar widget.
 <br/><br/>
 <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white">
