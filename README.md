@@ -1,79 +1,44 @@
-<!-- Repo: davd-snchz/davd-snchz → README.md (sube también la carpeta assets/) -->
-<div align="center">
-
+<!-- Generated from /content in https://github.com/davd-snchz/my-space-base by web/scripts/export-profiles.mjs. Edit there, not here. -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="David Sánchez Palomino. I build AI agents that talk, coordinate with each other and act in the real world." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/davd-snchz/my-space-base/main/brand/assets/mark-eclipse-dark.svg">
+  <img src="https://raw.githubusercontent.com/davd-snchz/my-space-base/main/brand/assets/mark-eclipse-light.svg" width="48" height="48" alt="">
 </picture>
 
-<br/>
+### David Sánchez
 
-<a href="https://www.linkedin.com/in/davidsanchezpalomino"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://x.com/davd_snchz"><img src="https://img.shields.io/badge/@davd__snchz-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
-<img src="https://img.shields.io/badge/Córdoba,_Spain-30363d?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Córdoba, Spain">
-<img src="https://img.shields.io/badge/Open_to_internships-2ea44f?style=for-the-badge" alt="Open to internships">
+**AI agents and systems engineer.** I build systems *with my own light.*
 
-</div>
+I build AI agents that talk, coordinate with each other and act in the real world. Third-year Computer Engineering student at the University of Córdoba.
 
----
+#### Building now
 
-### 👋 About me
+- **[DroneSwarm](https://github.com/davd-snchz/DroneSwarm)** · A drone swarm with no central coordinator that reproduces the shape of a human hand in real time.  
+  <sub>C++ · ROS 2 · Fast DDS · Zenoh · VXLAN · Tailscale · RViz2 · gtest · pytest</sub>
+- **[Aigis](https://github.com/davd-snchz/Aigis)** · A real-time voice agent that listens, reasons and speaks, running fully on my own machine.  
+  <sub>Python · PyTorch · Whisper · llama.cpp · Gemma · Qwen3-TTS · Silero VAD · AMD ROCm</sub>
 
-I'm a Computer Engineering student at Universidad de Córdoba. I like picking up tools and applying them to real, creative problems, from software to robots of any kind. The common thread is **AI agents that solve something real**: they listen, they coordinate and they act.
+#### Built before
 
-- 🛠️ **Now building:** a mini drone that orbits around you, sees and talks back, run by a team of AI agents (flight, vision, voice).
-- ⚡ Cutting time-to-first-audio in Aigis with a C++ streaming TTS engine.
-- 🎤 Leading the organizing team of **SalmorejoTech 2027** and giving Git, Python and Docker workshops at the Aula de Software Libre (UCO).
+- **[mystash](https://github.com/davd-snchz/mystash)** · Backend for a social app to log and share what you play, watch and read, built to learn DDD properly.  
+  <sub>Python · FastAPI · MongoDB · Docker · pytest · uv</sub>
+- **[Syntra](https://github.com/davd-snchz/Syntra)** · Server infrastructure for a chatbot platform with ERP integration, graded with the highest distinction.  
+  <sub>Docker · Nginx · CoreDNS · Tailscale · SSO · FastAPI · n8n</sub>
+- **[QuickTasks](https://github.com/davd-snchz/QuickTasks)** · An open-source Linux desktop widget for tasks and calendar, with a C++ backend and a TypeScript frontend.  
+  <sub>C++ · TypeScript · AGS · CMake · Hyprland</sub>
 
-### 🚀 Featured projects
+#### Around the work
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<b><a href="https://github.com/davd-snchz/aigis">Aigis</a></b>: a real-time voice assistant that runs 100% locally. It knows when you've finished talking, thinks and answers with a cloned voice.
-<br/><br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-<img src="https://img.shields.io/badge/llama.cpp-333?style=flat-square">
-<img src="https://img.shields.io/badge/Whisper-412991?style=flat-square">
-<img src="https://img.shields.io/badge/ROCm-ED1C24?style=flat-square&logo=amd&logoColor=white">
-</td>
-<td width="50%" valign="top">
-<b><a href="https://github.com/davd-snchz/DroneSwarm">DroneSwarm</a></b>: a leaderless ROS 2 drone swarm that shapes itself into your hand. It survives lost drones and absorbs late joiners.
-<br/><br/>
-<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white">
-<img src="https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white">
-<img src="https://img.shields.io/badge/Fast_DDS-555?style=flat-square">
-<img src="https://img.shields.io/badge/Zenoh-555?style=flat-square">
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<b><a href="https://github.com/davd-snchz/mystash">mystash</a></b>: a social-app backend built with DDD and hexagonal architecture.
-<br/><br/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white">
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
-</td>
-<td width="50%" valign="top">
-<b><a href="https://github.com/davd-snchz/QuickTasks">QuickTasks</a></b>: a Linux desktop task and calendar widget.
-<br/><br/>
-<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white">
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
-<img src="https://img.shields.io/badge/Hyprland-58E1FF?style=flat-square&logo=hyprland&logoColor=black">
-</td>
-</tr>
-</table>
+- Coordinator, SalmorejoTech 2027, Free Software Lab, University of Córdoba.
+- Coordination team member, Free Software Lab, University of Córdoba.
+- **Hands-on workshops: Git, Python and Docker.** Workshops for fellow students, from a first commit to a running container. More than 20 students so far.
 
-### 🧰 Toolbox
+#### Tools
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
-<img src="https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white">
-<img src="https://img.shields.io/badge/LLMs_%26_agents-8A2BE2?style=for-the-badge">
-<img src="https://img.shields.io/badge/ONNX_Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white">
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-</p>
+- **AI and agents:** Agentic engineering, llama.cpp, Whisper, Text-to-speech, Voice activity detection, PyTorch, ONNX Runtime, Latency profiling
+- **Distributed systems and robotics:** ROS 2, DDS (Fast DDS), Zenoh, VXLAN, Tailscale, RViz2
+- **Software design:** Domain-Driven Design, Hexagonal Architecture, Clean Architecture, TDD, pytest, gtest
+- **Backend and infrastructure:** FastAPI, REST APIs, MongoDB, MySQL, Docker, Kubernetes, Nginx, Linux
+
+Open to internships and research programs where AI agents meet the real world.
+
+[LinkedIn](https://www.linkedin.com/in/davidsanchezpalomino) · [X](https://x.com/davd_snchz) · [Email](mailto:davidsanchezpalomino200603@gmail.com)
