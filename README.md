@@ -1,5 +1,5 @@
 <!-- Generated from /content in https://github.com/davd-snchz/my-space-base by web/scripts/export-profiles.mjs and brand/templates. Edit there, not here. -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/header-night.png"><img src="assets/readme/header-day.png" alt="David Sánchez. AI agents and systems engineer. I build systems with my own light." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/header-night.png"><img src="assets/readme/header-day.png" alt="David Sánchez. AI agents and systems engineer. I build things that run on their own light." width="100%"></picture>
 
 I build AI agents that talk, coordinate with each other and act in the real world. Third-year Computer Engineering student at the University of Córdoba.
 
