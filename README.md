@@ -7,7 +7,7 @@ I build AI agents that talk, coordinate with each other and act in the real worl
 
 <p>
 <a href="https://github.com/davd-snchz/DroneSwarm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-droneswarm-night.png?v=99fe0f161f"><img src="assets/readme/card-droneswarm-day.png?v=2156bda808" alt="DroneSwarm: A drone swarm with no central coordinator that reproduces the shape of a human hand in real time." width="49%"></picture></a>
-<a href="https://github.com/davd-snchz/Aigis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-aigis-night.png?v=2eae09aaf9"><img src="assets/readme/card-aigis-day.png?v=6b46a98b31" alt="Aigis: A real-time voice agent that listens, reasons and speaks, running fully on my own machine." width="49%"></picture></a>
+<a href="https://github.com/davd-snchz/Aigis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-eclipse-night.png?v=c15f900812"><img src="assets/readme/card-eclipse-day.png?v=2e7d4e0919" alt="Eclipse (formerly Aigis): A voice assistant that lives on my own PC, speaks Spanish, and hands the heavy work to Claude while we keep talking." width="49%"></picture></a>
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/label-before-night.png?v=8fcd03bc12"><img src="assets/readme/label-before-day.png?v=945db42fe8" alt="Built before" width="100%"></picture>
